@@ -13,7 +13,7 @@ from selenium.common.exceptions import NoSuchElementException  # Added import
 
 path = r'C:\Users\sijus\Desktop'  # Windows path
 templist = []
-url = "https://rgcs-proxy.prod.yesb.juspay.net/UPI/login"
+url = "" #NPCI URL
 loginID = os.environ.get("SCRAPPER_LOGIN_ID")
 password = os.environ.get("SCRAPPER_PASSWORD")
 
