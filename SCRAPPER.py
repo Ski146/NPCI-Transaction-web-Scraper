@@ -11,7 +11,7 @@ from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import NoSuchElementException  # Added import
 
-path = r'C:\Users\sijus\Desktop'  # Windows path
+path = r'C:\Users\name\Desktop'  # Windows path
 templist = []
 url = "" #NPCI URL
 loginID = os.environ.get("SCRAPPER_LOGIN_ID")
